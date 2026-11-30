@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "245335629398",
+    "project_id": "sparespot-ai",
+    "storage_bucket": "sparespot-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:245335629398:android:baac75590a3df17fb225f7",
+        "android_client_info": {
+          "package_name": "com.sherapp.sparespot_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMRsQHSDAKa3RrrbmAy_puFBiKLf7E6_Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,75 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.iml
+*.ipr
+*.iws
+.idea/
+*.class
+
+# Android
+*.apk
+*.aab
+*.ap_
+local.properties
+.gradle/
+captures/
+.externalNativeBuild/
+.cxx/
+*.jks
+*.keystore
+
+# Firebase - NEVER commit real secrets
+# google-services.json IS committed (it's the public app config, not a secret key)
+# but do NOT commit:
+# .env
+# secrets.properties
+# firebase-service-account*.json
+
+# macOS
+.DS_Store
+*.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# IntelliJ / Android Studio
+*.iml
+.idea/
+out/
+
+# Pub
+.pub-cache/
+.pub/
+pubspec.lock
+
+# Test coverage
+coverage/
+lcov.info
+
+# Generated
+*.g.dart
+*.freezed.dart
+
+# Logs
+*.log
+
+# OS temp files
+*.tmp
+*.temp

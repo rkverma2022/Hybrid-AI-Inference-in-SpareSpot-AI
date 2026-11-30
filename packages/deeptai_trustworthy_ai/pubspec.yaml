@@ -1,0 +1,14 @@
+name: deeptai_trustworthy_ai
+description: "On-device Trustworthy AI governance: PII redaction, operational monitoring, risk detection, bias mitigation, explainable AI (XAI), and audit tracing."
+version: 0.1.0
+publish_to: 'none'
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  meta: ^1.16.0
+  crypto: ^3.0.3
+
+dev_dependencies:
+  test: ^1.25.0

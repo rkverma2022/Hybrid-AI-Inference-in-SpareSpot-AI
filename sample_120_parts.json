@@ -1,0 +1,1935 @@
+[
+  {
+    "id": "BULK-001",
+    "name": "Spark Plug NGK CPR8EA-9",
+    "partNumber": "NGK-CPR8EA9",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Shine",
+      "Honda Activa 6G"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-A01",
+    "quantity": 32,
+    "price": 145,
+    "description": "OEM engine spare part (NGK-CPR8EA9) compatible with Hero Splendor Plus, Honda Shine."
+  },
+  {
+    "id": "BULK-002",
+    "name": "Spark Plug Bosch UR4AC",
+    "partNumber": "BOS-UR4AC",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Hero HF Deluxe",
+      "Bajaj Platina 100",
+      "TVS Sport"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-A01",
+    "quantity": 28,
+    "price": 110,
+    "description": "OEM engine spare part (BOS-UR4AC) compatible with Hero HF Deluxe, Bajaj Platina 100."
+  },
+  {
+    "id": "BULK-003",
+    "name": "Spark Plug NGK CR7HSA",
+    "partNumber": "NGK-CR7HSA",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Honda Activa 5G",
+      "TVS Jupiter",
+      "Suzuki Access 125"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-A01",
+    "quantity": 24,
+    "price": 135,
+    "description": "OEM engine spare part (NGK-CR7HSA) compatible with Honda Activa 5G, TVS Jupiter."
+  },
+  {
+    "id": "BULK-004",
+    "name": "Spark Plug Twin Iridium RE",
+    "partNumber": "NGK-CR8EIX",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Royal Enfield Classic 350",
+      "Bajaj Pulsar NS200"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-A01",
+    "quantity": 12,
+    "price": 480,
+    "description": "OEM engine spare part (NGK-CR8EIX) compatible with Royal Enfield Classic 350, Bajaj Pulsar NS200."
+  },
+  {
+    "id": "BULK-005",
+    "name": "Spark Plug Champion P-RZ9HC",
+    "partNumber": "CHM-PRZ9HC",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "Bajaj Avenger 220"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-A01",
+    "quantity": 20,
+    "price": 125,
+    "description": "OEM engine spare part (CHM-PRZ9HC) compatible with Bajaj Pulsar 150, Bajaj Avenger 220."
+  },
+  {
+    "id": "BULK-006",
+    "name": "Engine Oil Filter Cartridge",
+    "partNumber": "HERO-OF-100",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero Passion Pro"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-A02",
+    "quantity": 40,
+    "price": 85,
+    "description": "OEM engine spare part (HERO-OF-100) compatible with Hero Splendor Plus, Hero Passion Pro."
+  },
+  {
+    "id": "BULK-007",
+    "name": "Oil Filter Paper Element RE 350",
+    "partNumber": "RE-OF-571012",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Royal Enfield Classic 350",
+      "Royal Enfield Meteor 350"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-A02",
+    "quantity": 22,
+    "price": 115,
+    "description": "OEM engine spare part (RE-OF-571012) compatible with Royal Enfield Classic 350, Royal Enfield Meteor 350."
+  },
+  {
+    "id": "BULK-008",
+    "name": "Oil Filter Pulsar 200NS",
+    "partNumber": "BAJ-JG571014",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Bajaj Pulsar NS200",
+      "KTM Duke 200"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-A02",
+    "quantity": 18,
+    "price": 95,
+    "description": "OEM engine spare part (BAJ-JG571014) compatible with Bajaj Pulsar NS200, KTM Duke 200."
+  },
+  {
+    "id": "BULK-009",
+    "name": "Oil Drain Bolt O-Ring Kit",
+    "partNumber": "HON-OR-12MM",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Honda Activa 6G",
+      "Honda Dio",
+      "Honda Shine"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-A02",
+    "quantity": 55,
+    "price": 35,
+    "description": "OEM engine spare part (HON-OR-12MM) compatible with Honda Activa 6G, Honda Dio."
+  },
+  {
+    "id": "BULK-010",
+    "name": "Oil Strainer Mesh Screen",
+    "partNumber": "TVS-OS-AP160",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "TVS Apache RTR 160",
+      "TVS Apache RTR 200"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-A02",
+    "quantity": 16,
+    "price": 75,
+    "description": "OEM engine spare part (TVS-OS-AP160) compatible with TVS Apache RTR 160, TVS Apache RTR 200."
+  },
+  {
+    "id": "BULK-011",
+    "name": "Air Filter Foam Element Splendor",
+    "partNumber": "HERO-AF-SPL",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero HF Deluxe"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-A03",
+    "quantity": 30,
+    "price": 140,
+    "description": "OEM engine spare part (HERO-AF-SPL) compatible with Hero Splendor Plus, Hero HF Deluxe."
+  },
+  {
+    "id": "BULK-012",
+    "name": "Air Filter Viscous Paper Activa 6G",
+    "partNumber": "HON-AF-ACT6G",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Honda Activa 6G",
+      "Honda Dio"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-A03",
+    "quantity": 34,
+    "price": 195,
+    "description": "OEM engine spare part (HON-AF-ACT6G) compatible with Honda Activa 6G, Honda Dio."
+  },
+  {
+    "id": "BULK-013",
+    "name": "Air Filter Assembly Pulsar 150",
+    "partNumber": "BAJ-AF-P150",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "Bajaj Pulsar 180"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-A03",
+    "quantity": 21,
+    "price": 210,
+    "description": "OEM engine spare part (BAJ-AF-P150) compatible with Bajaj Pulsar 150, Bajaj Pulsar 180."
+  },
+  {
+    "id": "BULK-014",
+    "name": "Air Filter Classic 350 BS6",
+    "partNumber": "RE-AF-J1C",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Royal Enfield Classic 350",
+      "Royal Enfield Hunter 350"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-A03",
+    "quantity": 14,
+    "price": 285,
+    "description": "OEM engine spare part (RE-AF-J1C) compatible with Royal Enfield Classic 350, Royal Enfield Hunter 350."
+  },
+  {
+    "id": "BULK-015",
+    "name": "Air Filter TVS Jupiter 110",
+    "partNumber": "TVS-AF-JUP",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "TVS Jupiter",
+      "TVS Zest 110"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-A03",
+    "quantity": 26,
+    "price": 175,
+    "description": "OEM engine spare part (TVS-AF-JUP) compatible with TVS Jupiter, TVS Zest 110."
+  },
+  {
+    "id": "BULK-016",
+    "name": "Carburetor Main & Slow Jet Kit",
+    "partNumber": "MIK-JET-100",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Bajaj Platina 100"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-A04",
+    "quantity": 19,
+    "price": 160,
+    "description": "OEM engine spare part (MIK-JET-100) compatible with Hero Splendor Plus, Bajaj Platina 100."
+  },
+  {
+    "id": "BULK-017",
+    "name": "Carburetor Float & Needle Valve",
+    "partNumber": "HON-FLT-SHN",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Honda Shine",
+      "Honda Unicorn 160"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-A04",
+    "quantity": 15,
+    "price": 220,
+    "description": "OEM engine spare part (HON-FLT-SHN) compatible with Honda Shine, Honda Unicorn 160."
+  },
+  {
+    "id": "BULK-018",
+    "name": "Carburetor Diaphragm Slide",
+    "partNumber": "BAJ-DIA-P150",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "Bajaj Avenger 220"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-A04",
+    "quantity": 11,
+    "price": 340,
+    "description": "OEM engine spare part (BAJ-DIA-P150) compatible with Bajaj Pulsar 150, Bajaj Avenger 220."
+  },
+  {
+    "id": "BULK-019",
+    "name": "Throttle Position Sensor Gasket",
+    "partNumber": "HON-TPS-ACT",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Honda Activa 6G",
+      "Honda SP 125"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-A04",
+    "quantity": 20,
+    "price": 90,
+    "description": "OEM engine spare part (HON-TPS-ACT) compatible with Honda Activa 6G, Honda SP 125."
+  },
+  {
+    "id": "BULK-020",
+    "name": "Intake Manifold Rubber Boot",
+    "partNumber": "YAM-IMB-FZS",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Yamaha FZ-S V3",
+      "Yamaha R15 V3"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-A04",
+    "quantity": 10,
+    "price": 260,
+    "description": "OEM engine spare part (YAM-IMB-FZS) compatible with Yamaha FZ-S V3, Yamaha R15 V3."
+  },
+  {
+    "id": "BULK-021",
+    "name": "Intake & Exhaust Valve Set",
+    "partNumber": "HERO-VLV-SPL",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero Passion Pro"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-A05",
+    "quantity": 16,
+    "price": 380,
+    "description": "OEM engine spare part (HERO-VLV-SPL) compatible with Hero Splendor Plus, Hero Passion Pro."
+  },
+  {
+    "id": "BULK-022",
+    "name": "Rocker Arm Assembly Pair",
+    "partNumber": "HON-RCK-SHN",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Honda Shine",
+      "Honda Unicorn 160"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-A05",
+    "quantity": 12,
+    "price": 620,
+    "description": "OEM engine spare part (HON-RCK-SHN) compatible with Honda Shine, Honda Unicorn 160."
+  },
+  {
+    "id": "BULK-023",
+    "name": "Camshaft Timing Chain 84L",
+    "partNumber": "ROL-TC-84L",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero Glamour"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-A05",
+    "quantity": 22,
+    "price": 240,
+    "description": "OEM engine spare part (ROL-TC-84L) compatible with Hero Splendor Plus, Hero Glamour."
+  },
+  {
+    "id": "BULK-024",
+    "name": "Valve Stem Oil Seal Pair",
+    "partNumber": "NOK-VSS-125",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Bajaj Discover 125",
+      "Honda Shine"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-A05",
+    "quantity": 48,
+    "price": 65,
+    "description": "OEM engine spare part (NOK-VSS-125) compatible with Bajaj Discover 125, Honda Shine."
+  },
+  {
+    "id": "BULK-025",
+    "name": "Timing Chain Tensioner Lifter",
+    "partNumber": "BAJ-TCT-P150",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "Bajaj Pulsar NS200"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-A05",
+    "quantity": 14,
+    "price": 310,
+    "description": "OEM engine spare part (BAJ-TCT-P150) compatible with Bajaj Pulsar 150, Bajaj Pulsar NS200."
+  },
+  {
+    "id": "BULK-026",
+    "name": "Piston Ring Set Standard 50mm",
+    "partNumber": "GOE-PR-50STD",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero HF Deluxe"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-A06",
+    "quantity": 18,
+    "price": 420,
+    "description": "OEM engine spare part (GOE-PR-50STD) compatible with Hero Splendor Plus, Hero HF Deluxe."
+  },
+  {
+    "id": "BULK-027",
+    "name": "Piston Ring Set 0.25mm Oversize",
+    "partNumber": "GOE-PR-50OS",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero Passion Pro"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-A06",
+    "quantity": 12,
+    "price": 430,
+    "description": "OEM engine spare part (GOE-PR-50OS) compatible with Hero Splendor Plus, Hero Passion Pro."
+  },
+  {
+    "id": "BULK-028",
+    "name": "Cylinder Head Gasket Copper",
+    "partNumber": "ELR-HG-100",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Bajaj Platina 100"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-A06",
+    "quantity": 35,
+    "price": 95,
+    "description": "OEM engine spare part (ELR-HG-100) compatible with Hero Splendor Plus, Bajaj Platina 100."
+  },
+  {
+    "id": "BULK-029",
+    "name": "Full Engine Packing Gasket Kit",
+    "partNumber": "TAL-GK-P150",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "Bajaj Pulsar 180"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-A06",
+    "quantity": 15,
+    "price": 290,
+    "description": "OEM engine spare part (TAL-GK-P150) compatible with Bajaj Pulsar 150, Bajaj Pulsar 180."
+  },
+  {
+    "id": "BULK-030",
+    "name": "Clutch Cover Paper Gasket",
+    "partNumber": "RE-CG-350",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Royal Enfield Classic 350",
+      "Royal Enfield Bullet 350"
+    ],
+    "rackId": "RACK-A",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-A06",
+    "quantity": 20,
+    "price": 110,
+    "description": "OEM engine spare part (RE-CG-350) compatible with Royal Enfield Classic 350, Royal Enfield Bullet 350."
+  },
+  {
+    "id": "BULK-031",
+    "name": "Front Disc Brake Pad Set KBX",
+    "partNumber": "KBX-DP-P150",
+    "category": "Brakes",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "TVS Apache RTR 160"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-B01",
+    "quantity": 28,
+    "price": 220,
+    "description": "OEM brakes spare part (KBX-DP-P150) compatible with Bajaj Pulsar 150, TVS Apache RTR 160."
+  },
+  {
+    "id": "BULK-032",
+    "name": "Front Disc Brake Pad Nissin Shine",
+    "partNumber": "NIS-DP-SHN",
+    "category": "Brakes",
+    "compatibleVehicles": [
+      "Honda Shine",
+      "Honda Unicorn 160"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-B01",
+    "quantity": 24,
+    "price": 295,
+    "description": "OEM brakes spare part (NIS-DP-SHN) compatible with Honda Shine, Honda Unicorn 160."
+  },
+  {
+    "id": "BULK-033",
+    "name": "Sintered Front Brake Pad RE 350",
+    "partNumber": "BRE-DP-RE350",
+    "category": "Brakes",
+    "compatibleVehicles": [
+      "Royal Enfield Classic 350",
+      "Royal Enfield Meteor 350"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-B01",
+    "quantity": 14,
+    "price": 540,
+    "description": "OEM brakes spare part (BRE-DP-RE350) compatible with Royal Enfield Classic 350, Royal Enfield Meteor 350."
+  },
+  {
+    "id": "BULK-034",
+    "name": "Rear Disc Brake Pad R15 V3",
+    "partNumber": "YAM-DP-R15R",
+    "category": "Brakes",
+    "compatibleVehicles": [
+      "Yamaha R15 V3",
+      "Yamaha FZ-S V3"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-B01",
+    "quantity": 16,
+    "price": 360,
+    "description": "OEM brakes spare part (YAM-DP-R15R) compatible with Yamaha R15 V3, Yamaha FZ-S V3."
+  },
+  {
+    "id": "BULK-035",
+    "name": "Front Master Cylinder Repair Kit",
+    "partNumber": "ASK-MCK-14",
+    "category": "Brakes",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "Honda Unicorn 160"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-B01",
+    "quantity": 19,
+    "price": 185,
+    "description": "OEM brakes spare part (ASK-MCK-14) compatible with Bajaj Pulsar 150, Honda Unicorn 160."
+  },
+  {
+    "id": "BULK-036",
+    "name": "Rear Drum Brake Shoe Set 110mm",
+    "partNumber": "ASK-BS-SPL",
+    "category": "Brakes",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero HF Deluxe"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-B02",
+    "quantity": 36,
+    "price": 170,
+    "description": "OEM brakes spare part (ASK-BS-SPL) compatible with Hero Splendor Plus, Hero HF Deluxe."
+  },
+  {
+    "id": "BULK-037",
+    "name": "Rear Brake Shoe Activa 6G",
+    "partNumber": "HON-BS-ACT6G",
+    "category": "Brakes",
+    "compatibleVehicles": [
+      "Honda Activa 6G",
+      "Honda Dio"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-B02",
+    "quantity": 32,
+    "price": 195,
+    "description": "OEM brakes spare part (HON-BS-ACT6G) compatible with Honda Activa 6G, Honda Dio."
+  },
+  {
+    "id": "BULK-038",
+    "name": "Front Drum Brake Shoe Jupiter",
+    "partNumber": "TVS-BS-JUP",
+    "category": "Brakes",
+    "compatibleVehicles": [
+      "TVS Jupiter",
+      "TVS Ntorq 125"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-B02",
+    "quantity": 25,
+    "price": 185,
+    "description": "OEM brakes spare part (TVS-BS-JUP) compatible with TVS Jupiter, TVS Ntorq 125."
+  },
+  {
+    "id": "BULK-039",
+    "name": "Rear Brake Shoe Pulsar 150",
+    "partNumber": "ASK-BS-P150",
+    "category": "Brakes",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "Bajaj Discover 125"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-B02",
+    "quantity": 22,
+    "price": 230,
+    "description": "OEM brakes spare part (ASK-BS-P150) compatible with Bajaj Pulsar 150, Bajaj Discover 125."
+  },
+  {
+    "id": "BULK-040",
+    "name": "Brake Shoe Return Spring Pair",
+    "partNumber": "OEM-BSP-110",
+    "category": "Brakes",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Activa 6G"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-B02",
+    "quantity": 50,
+    "price": 40,
+    "description": "OEM brakes spare part (OEM-BSP-110) compatible with Hero Splendor Plus, Honda Activa 6G."
+  },
+  {
+    "id": "BULK-041",
+    "name": "Clutch Friction Plate Set (4 Pc)",
+    "partNumber": "FCC-CP-SPL",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero Passion Pro"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-B03",
+    "quantity": 20,
+    "price": 410,
+    "description": "OEM transmission spare part (FCC-CP-SPL) compatible with Hero Splendor Plus, Hero Passion Pro."
+  },
+  {
+    "id": "BULK-042",
+    "name": "Clutch Plate Kit Pulsar 150 (5 Pc)",
+    "partNumber": "FCC-CP-P150",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "Bajaj Avenger 220"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-B03",
+    "quantity": 18,
+    "price": 560,
+    "description": "OEM transmission spare part (FCC-CP-P150) compatible with Bajaj Pulsar 150, Bajaj Avenger 220."
+  },
+  {
+    "id": "BULK-043",
+    "name": "Clutch Friction Discs Apache 160",
+    "partNumber": "TVS-CP-AP160",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "TVS Apache RTR 160",
+      "TVS Apache RTR 180"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-B03",
+    "quantity": 14,
+    "price": 620,
+    "description": "OEM transmission spare part (TVS-CP-AP160) compatible with TVS Apache RTR 160, TVS Apache RTR 180."
+  },
+  {
+    "id": "BULK-044",
+    "name": "Clutch Plate Set Honda Shine",
+    "partNumber": "FCC-CP-SHN",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Honda Shine",
+      "Honda SP 125"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-B03",
+    "quantity": 16,
+    "price": 490,
+    "description": "OEM transmission spare part (FCC-CP-SHN) compatible with Honda Shine, Honda SP 125."
+  },
+  {
+    "id": "BULK-045",
+    "name": "Scooter CVT Variator Belt",
+    "partNumber": "BAN-CVT-ACT",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Honda Activa 6G",
+      "Suzuki Access 125"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-B03",
+    "quantity": 22,
+    "price": 450,
+    "description": "OEM transmission spare part (BAN-CVT-ACT) compatible with Honda Activa 6G, Suzuki Access 125."
+  },
+  {
+    "id": "BULK-046",
+    "name": "Clutch Compression Spring Set",
+    "partNumber": "OEM-CS-4PC",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Shine"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-B04",
+    "quantity": 30,
+    "price": 95,
+    "description": "OEM transmission spare part (OEM-CS-4PC) compatible with Hero Splendor Plus, Honda Shine."
+  },
+  {
+    "id": "BULK-047",
+    "name": "Clutch Center & Hub Assembly",
+    "partNumber": "FCC-CH-P150",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "Bajaj Discover 125"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-B04",
+    "quantity": 10,
+    "price": 680,
+    "description": "OEM transmission spare part (FCC-CH-P150) compatible with Bajaj Pulsar 150, Bajaj Discover 125."
+  },
+  {
+    "id": "BULK-048",
+    "name": "Clutch Release Lifter Bearing",
+    "partNumber": "SKF-CRB-6001",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Bajaj Pulsar 150"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-B04",
+    "quantity": 26,
+    "price": 120,
+    "description": "OEM transmission spare part (SKF-CRB-6001) compatible with Hero Splendor Plus, Bajaj Pulsar 150."
+  },
+  {
+    "id": "BULK-049",
+    "name": "CVT Clutch Shoe & Roller Weight",
+    "partNumber": "HON-RLR-ACT",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Honda Activa 6G",
+      "TVS Jupiter"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-B04",
+    "quantity": 18,
+    "price": 320,
+    "description": "OEM transmission spare part (HON-RLR-ACT) compatible with Honda Activa 6G, TVS Jupiter."
+  },
+  {
+    "id": "BULK-050",
+    "name": "Kick Starter Ratchet Gear",
+    "partNumber": "HERO-KCK-SPL",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero HF Deluxe"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-B04",
+    "quantity": 15,
+    "price": 245,
+    "description": "OEM transmission spare part (HERO-KCK-SPL) compatible with Hero Splendor Plus, Hero HF Deluxe."
+  },
+  {
+    "id": "BULK-051",
+    "name": "Chain Sprocket Kit 428H-14T/44T",
+    "partNumber": "ROL-CSK-SPL",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero Passion Pro"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-B05",
+    "quantity": 16,
+    "price": 690,
+    "description": "OEM transmission spare part (ROL-CSK-SPL) compatible with Hero Splendor Plus, Hero Passion Pro."
+  },
+  {
+    "id": "BULK-052",
+    "name": "Chain Sprocket Kit Pulsar 150",
+    "partNumber": "ROL-CSK-P150",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "Bajaj Pulsar 180"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-B05",
+    "quantity": 14,
+    "price": 980,
+    "description": "OEM transmission spare part (ROL-CSK-P150) compatible with Bajaj Pulsar 150, Bajaj Pulsar 180."
+  },
+  {
+    "id": "BULK-053",
+    "name": "O-Ring Chain Sprocket Kit RE 350",
+    "partNumber": "ROL-CSK-RE350",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Royal Enfield Classic 350",
+      "Royal Enfield Meteor 350"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-B05",
+    "quantity": 9,
+    "price": 1650,
+    "description": "OEM transmission spare part (ROL-CSK-RE350) compatible with Royal Enfield Classic 350, Royal Enfield Meteor 350."
+  },
+  {
+    "id": "BULK-054",
+    "name": "Brass Chain Sprocket Kit Shine",
+    "partNumber": "DIA-CSK-SHN",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Honda Shine",
+      "Honda Unicorn 160"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-B05",
+    "quantity": 12,
+    "price": 850,
+    "description": "OEM transmission spare part (DIA-CSK-SHN) compatible with Honda Shine, Honda Unicorn 160."
+  },
+  {
+    "id": "BULK-055",
+    "name": "Chain Sprocket Kit Apache RTR 160",
+    "partNumber": "ROL-CSK-AP160",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "TVS Apache RTR 160",
+      "TVS Apache RTR 200"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-B05",
+    "quantity": 11,
+    "price": 1050,
+    "description": "OEM transmission spare part (ROL-CSK-AP160) compatible with TVS Apache RTR 160, TVS Apache RTR 200."
+  },
+  {
+    "id": "BULK-056",
+    "name": "Drive Chain 428H-108L Heavy Duty",
+    "partNumber": "ROL-DC-108L",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Bajaj Platina 100"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-B06",
+    "quantity": 20,
+    "price": 420,
+    "description": "OEM transmission spare part (ROL-DC-108L) compatible with Hero Splendor Plus, Bajaj Platina 100."
+  },
+  {
+    "id": "BULK-057",
+    "name": "O-Ring Drive Chain 520-104L",
+    "partNumber": "DID-DC-520",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Royal Enfield Classic 350",
+      "KTM Duke 200"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-B06",
+    "quantity": 10,
+    "price": 1150,
+    "description": "OEM transmission spare part (DID-DC-520) compatible with Royal Enfield Classic 350, KTM Duke 200."
+  },
+  {
+    "id": "BULK-058",
+    "name": "Chain Master Lock Link 428H",
+    "partNumber": "ROL-ML-428",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Shine",
+      "Bajaj Pulsar 150"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-B06",
+    "quantity": 75,
+    "price": 25,
+    "description": "OEM transmission spare part (ROL-ML-428) compatible with Hero Splendor Plus, Honda Shine."
+  },
+  {
+    "id": "BULK-059",
+    "name": "Chain Adjuster Tensioner Plate",
+    "partNumber": "OEM-CA-SPL",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero HF Deluxe"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-B06",
+    "quantity": 28,
+    "price": 65,
+    "description": "OEM transmission spare part (OEM-CA-SPL) compatible with Hero Splendor Plus, Hero HF Deluxe."
+  },
+  {
+    "id": "BULK-060",
+    "name": "Front 14T Countershaft Sprocket",
+    "partNumber": "ROL-FS-14T",
+    "category": "Transmission",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Bajaj Platina 100"
+    ],
+    "rackId": "RACK-B",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-B06",
+    "quantity": 24,
+    "price": 130,
+    "description": "OEM transmission spare part (ROL-FS-14T) compatible with Hero Splendor Plus, Bajaj Platina 100."
+  },
+  {
+    "id": "BULK-061",
+    "name": "Clutch Cable Steel Core Splendor",
+    "partNumber": "SUP-CC-SPL",
+    "category": "Cables",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero HF Deluxe"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-C01",
+    "quantity": 34,
+    "price": 115,
+    "description": "OEM cables spare part (SUP-CC-SPL) compatible with Hero Splendor Plus, Hero HF Deluxe."
+  },
+  {
+    "id": "BULK-062",
+    "name": "Clutch Cable Heavy Duty Pulsar",
+    "partNumber": "SUP-CC-P150",
+    "category": "Cables",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "Bajaj Pulsar NS200"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-C01",
+    "quantity": 26,
+    "price": 155,
+    "description": "OEM cables spare part (SUP-CC-P150) compatible with Bajaj Pulsar 150, Bajaj Pulsar NS200."
+  },
+  {
+    "id": "BULK-063",
+    "name": "Clutch Cable Honda Shine",
+    "partNumber": "SUP-CC-SHN",
+    "category": "Cables",
+    "compatibleVehicles": [
+      "Honda Shine",
+      "Honda Unicorn 160"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-C01",
+    "quantity": 22,
+    "price": 145,
+    "description": "OEM cables spare part (SUP-CC-SHN) compatible with Honda Shine, Honda Unicorn 160."
+  },
+  {
+    "id": "BULK-064",
+    "name": "Clutch Cable Classic 350",
+    "partNumber": "RE-CC-350",
+    "category": "Cables",
+    "compatibleVehicles": [
+      "Royal Enfield Classic 350",
+      "Royal Enfield Bullet 350"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-C01",
+    "quantity": 18,
+    "price": 210,
+    "description": "OEM cables spare part (RE-CC-350) compatible with Royal Enfield Classic 350, Royal Enfield Bullet 350."
+  },
+  {
+    "id": "BULK-065",
+    "name": "Clutch Cable Yamaha FZ-S V3",
+    "partNumber": "YAM-CC-FZS",
+    "category": "Cables",
+    "compatibleVehicles": [
+      "Yamaha FZ-S V3",
+      "Yamaha R15 V3"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-C01",
+    "quantity": 15,
+    "price": 195,
+    "description": "OEM cables spare part (YAM-CC-FZS) compatible with Yamaha FZ-S V3, Yamaha R15 V3."
+  },
+  {
+    "id": "BULK-066",
+    "name": "Accelerator Throttle Cable Activa",
+    "partNumber": "SUP-AC-ACT",
+    "category": "Cables",
+    "compatibleVehicles": [
+      "Honda Activa 6G",
+      "Honda Dio"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-C02",
+    "quantity": 30,
+    "price": 135,
+    "description": "OEM cables spare part (SUP-AC-ACT) compatible with Honda Activa 6G, Honda Dio."
+  },
+  {
+    "id": "BULK-067",
+    "name": "Accelerator Cable Splendor Plus",
+    "partNumber": "SUP-AC-SPL",
+    "category": "Cables",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero Passion Pro"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-C02",
+    "quantity": 28,
+    "price": 105,
+    "description": "OEM cables spare part (SUP-AC-SPL) compatible with Hero Splendor Plus, Hero Passion Pro."
+  },
+  {
+    "id": "BULK-068",
+    "name": "Throttle Cable Dual Pull Apache",
+    "partNumber": "TVS-AC-AP160",
+    "category": "Cables",
+    "compatibleVehicles": [
+      "TVS Apache RTR 160",
+      "TVS Ntorq 125"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-C02",
+    "quantity": 14,
+    "price": 220,
+    "description": "OEM cables spare part (TVS-AC-AP160) compatible with TVS Apache RTR 160, TVS Ntorq 125."
+  },
+  {
+    "id": "BULK-069",
+    "name": "Choke Cable Assembly Platina",
+    "partNumber": "SUP-CHK-PLT",
+    "category": "Cables",
+    "compatibleVehicles": [
+      "Bajaj Platina 100",
+      "Bajaj Discover 125"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-C02",
+    "quantity": 20,
+    "price": 95,
+    "description": "OEM cables spare part (SUP-CHK-PLT) compatible with Bajaj Platina 100, Bajaj Discover 125."
+  },
+  {
+    "id": "BULK-070",
+    "name": "Seat Lock Release Cable Activa",
+    "partNumber": "HON-SLC-ACT",
+    "category": "Cables",
+    "compatibleVehicles": [
+      "Honda Activa 6G",
+      "TVS Jupiter"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-C02",
+    "quantity": 24,
+    "price": 120,
+    "description": "OEM cables spare part (HON-SLC-ACT) compatible with Honda Activa 6G, TVS Jupiter."
+  },
+  {
+    "id": "BULK-071",
+    "name": "Front Brake Cable Combi Activa",
+    "partNumber": "SUP-FBC-ACT",
+    "category": "Cables",
+    "compatibleVehicles": [
+      "Honda Activa 6G",
+      "Honda Dio"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-C03",
+    "quantity": 25,
+    "price": 150,
+    "description": "OEM cables spare part (SUP-FBC-ACT) compatible with Honda Activa 6G, Honda Dio."
+  },
+  {
+    "id": "BULK-072",
+    "name": "Rear Brake Cable Combi Jupiter",
+    "partNumber": "TVS-RBC-JUP",
+    "category": "Cables",
+    "compatibleVehicles": [
+      "TVS Jupiter",
+      "Suzuki Access 125"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-C03",
+    "quantity": 22,
+    "price": 165,
+    "description": "OEM cables spare part (TVS-RBC-JUP) compatible with TVS Jupiter, Suzuki Access 125."
+  },
+  {
+    "id": "BULK-073",
+    "name": "Speedometer Inner & Outer Cable",
+    "partNumber": "SUP-SPC-SPL",
+    "category": "Cables",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Shine"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-C03",
+    "quantity": 30,
+    "price": 110,
+    "description": "OEM cables spare part (SUP-SPC-SPL) compatible with Hero Splendor Plus, Honda Shine."
+  },
+  {
+    "id": "BULK-074",
+    "name": "Speedometer Cable Classic 350",
+    "partNumber": "RE-SPC-350",
+    "category": "Cables",
+    "compatibleVehicles": [
+      "Royal Enfield Classic 350",
+      "Royal Enfield Bullet 350"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-C03",
+    "quantity": 16,
+    "price": 190,
+    "description": "OEM cables spare part (RE-SPC-350) compatible with Royal Enfield Classic 350, Royal Enfield Bullet 350."
+  },
+  {
+    "id": "BULK-075",
+    "name": "Front Drum Brake Cable Splendor",
+    "partNumber": "SUP-FBC-SPL",
+    "category": "Cables",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero HF Deluxe"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-C03",
+    "quantity": 28,
+    "price": 105,
+    "description": "OEM cables spare part (SUP-FBC-SPL) compatible with Hero Splendor Plus, Hero HF Deluxe."
+  },
+  {
+    "id": "BULK-076",
+    "name": "Headlight Halogen Bulb H4 12V 35W",
+    "partNumber": "PHI-H4-35W",
+    "category": "Electrical",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Shine",
+      "Bajaj Pulsar 150"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-C04",
+    "quantity": 35,
+    "price": 160,
+    "description": "OEM electrical spare part (PHI-H4-35W) compatible with Hero Splendor Plus, Honda Shine."
+  },
+  {
+    "id": "BULK-077",
+    "name": "Headlight LED Bulb H4 Cool White",
+    "partNumber": "OSR-LED-H4",
+    "category": "Electrical",
+    "compatibleVehicles": [
+      "Honda Activa 6G",
+      "TVS Apache RTR 160",
+      "Royal Enfield Classic 350"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-C04",
+    "quantity": 20,
+    "price": 480,
+    "description": "OEM electrical spare part (OSR-LED-H4) compatible with Honda Activa 6G, TVS Apache RTR 160."
+  },
+  {
+    "id": "BULK-078",
+    "name": "Tail Light & Brake Bulb 12V 21/5W",
+    "partNumber": "PHI-1157-12V",
+    "category": "Electrical",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Activa 6G",
+      "Bajaj Platina 100"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-C04",
+    "quantity": 45,
+    "price": 45,
+    "description": "OEM electrical spare part (PHI-1157-12V) compatible with Hero Splendor Plus, Honda Activa 6G."
+  },
+  {
+    "id": "BULK-079",
+    "name": "Turn Indicator Amber Bulb 12V 10W",
+    "partNumber": "OSR-IND-10W",
+    "category": "Electrical",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Bajaj Pulsar 150"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-C04",
+    "quantity": 50,
+    "price": 35,
+    "description": "OEM electrical spare part (OSR-IND-10W) compatible with Hero Splendor Plus, Bajaj Pulsar 150."
+  },
+  {
+    "id": "BULK-080",
+    "name": "Speedometer T10 Pilot Wedge Bulb",
+    "partNumber": "PHI-T10-LED",
+    "category": "Electrical",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "TVS Jupiter"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-C04",
+    "quantity": 40,
+    "price": 50,
+    "description": "OEM electrical spare part (PHI-T10-LED) compatible with Hero Splendor Plus, TVS Jupiter."
+  },
+  {
+    "id": "BULK-081",
+    "name": "12V High Tone Disc Horn",
+    "partNumber": "MIN-HRN-12V",
+    "category": "Electrical",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Activa 6G",
+      "Bajaj Pulsar 150"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-C05",
+    "quantity": 24,
+    "price": 210,
+    "description": "OEM electrical spare part (MIN-HRN-12V) compatible with Hero Splendor Plus, Honda Activa 6G."
+  },
+  {
+    "id": "BULK-082",
+    "name": "Self Starter Relay Solenoid 12V",
+    "partNumber": "VAR-SSR-12V",
+    "category": "Electrical",
+    "compatibleVehicles": [
+      "Honda Activa 6G",
+      "Bajaj Pulsar 150",
+      "TVS Apache RTR 160"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-C05",
+    "quantity": 22,
+    "price": 185,
+    "description": "OEM electrical spare part (VAR-SSR-12V) compatible with Honda Activa 6G, Bajaj Pulsar 150."
+  },
+  {
+    "id": "BULK-083",
+    "name": "2-Pin LED Indicator Flasher Relay",
+    "partNumber": "MIN-FLS-2PIN",
+    "category": "Electrical",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Shine"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-C05",
+    "quantity": 30,
+    "price": 95,
+    "description": "OEM electrical spare part (MIN-FLS-2PIN) compatible with Hero Splendor Plus, Honda Shine."
+  },
+  {
+    "id": "BULK-084",
+    "name": "Regulator Rectifier RR Unit 12V",
+    "partNumber": "VAR-RR-ACT",
+    "category": "Electrical",
+    "compatibleVehicles": [
+      "Honda Activa 6G",
+      "Hero Splendor Plus"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-C05",
+    "quantity": 16,
+    "price": 390,
+    "description": "OEM electrical spare part (VAR-RR-ACT) compatible with Honda Activa 6G, Hero Splendor Plus."
+  },
+  {
+    "id": "BULK-085",
+    "name": "Blade Fuse Assortment 10A/15A/20A",
+    "partNumber": "OEM-FUSE-SET",
+    "category": "Electrical",
+    "compatibleVehicles": [
+      "Bajaj Pulsar NS200",
+      "Royal Enfield Classic 350"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-C05",
+    "quantity": 60,
+    "price": 40,
+    "description": "OEM electrical spare part (OEM-FUSE-SET) compatible with Bajaj Pulsar NS200, Royal Enfield Classic 350."
+  },
+  {
+    "id": "BULK-086",
+    "name": "Digital CDI Ignition Unit Splendor",
+    "partNumber": "VAR-CDI-SPL",
+    "category": "Electrical",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero Passion Pro"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-C06",
+    "quantity": 14,
+    "price": 520,
+    "description": "OEM electrical spare part (VAR-CDI-SPL) compatible with Hero Splendor Plus, Hero Passion Pro."
+  },
+  {
+    "id": "BULK-087",
+    "name": "High Tension Ignition Coil + Cap",
+    "partNumber": "VAR-IC-P150",
+    "category": "Electrical",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "Honda Shine"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-C06",
+    "quantity": 18,
+    "price": 310,
+    "description": "OEM electrical spare part (VAR-IC-P150) compatible with Bajaj Pulsar 150, Honda Shine."
+  },
+  {
+    "id": "BULK-088",
+    "name": "Stator Magneto Coil Plate",
+    "partNumber": "VAR-STM-ACT",
+    "category": "Electrical",
+    "compatibleVehicles": [
+      "Honda Activa 6G",
+      "TVS Jupiter"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-C06",
+    "quantity": 10,
+    "price": 780,
+    "description": "OEM electrical spare part (VAR-STM-ACT) compatible with Honda Activa 6G, TVS Jupiter."
+  },
+  {
+    "id": "BULK-089",
+    "name": "Spark Plug Suppressor Cap Silicone",
+    "partNumber": "NGK-SPC-RED",
+    "category": "Electrical",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "TVS Apache RTR 160"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-C06",
+    "quantity": 32,
+    "price": 85,
+    "description": "OEM electrical spare part (NGK-SPC-RED) compatible with Bajaj Pulsar 150, TVS Apache RTR 160."
+  },
+  {
+    "id": "BULK-090",
+    "name": "Ignition Key Lock Set 2-Wire",
+    "partNumber": "MIN-KEY-SPL",
+    "category": "Electrical",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero HF Deluxe"
+    ],
+    "rackId": "RACK-C",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-C06",
+    "quantity": 15,
+    "price": 340,
+    "description": "OEM electrical spare part (MIN-KEY-SPL) compatible with Hero Splendor Plus, Hero HF Deluxe."
+  },
+  {
+    "id": "BULK-091",
+    "name": "Front Wheel Bearing 6201-2RS",
+    "partNumber": "SKF-6201-2RS",
+    "category": "Bearings",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Activa 6G"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-D01",
+    "quantity": 40,
+    "price": 115,
+    "description": "OEM bearings spare part (SKF-6201-2RS) compatible with Hero Splendor Plus, Honda Activa 6G."
+  },
+  {
+    "id": "BULK-092",
+    "name": "Rear Wheel Bearing 6203-2RS",
+    "partNumber": "SKF-6203-2RS",
+    "category": "Bearings",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "TVS Apache RTR 160"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-D01",
+    "quantity": 35,
+    "price": 145,
+    "description": "OEM bearings spare part (SKF-6203-2RS) compatible with Bajaj Pulsar 150, TVS Apache RTR 160."
+  },
+  {
+    "id": "BULK-093",
+    "name": "Rear Sprocket Drum Bearing 6004",
+    "partNumber": "SKF-6004-2RS",
+    "category": "Bearings",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Shine"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-D01",
+    "quantity": 28,
+    "price": 165,
+    "description": "OEM bearings spare part (SKF-6004-2RS) compatible with Hero Splendor Plus, Honda Shine."
+  },
+  {
+    "id": "BULK-094",
+    "name": "Steering Cone Set Ball Bearing Kit",
+    "partNumber": "NBC-STR-SPL",
+    "category": "Bearings",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Activa 6G"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-D01",
+    "quantity": 20,
+    "price": 260,
+    "description": "OEM bearings spare part (NBC-STR-SPL) compatible with Hero Splendor Plus, Honda Activa 6G."
+  },
+  {
+    "id": "BULK-095",
+    "name": "Rear Wheel Bearing 6301-2RS",
+    "partNumber": "NBC-6301-2RS",
+    "category": "Bearings",
+    "compatibleVehicles": [
+      "TVS Jupiter",
+      "Suzuki Access 125"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-D01",
+    "quantity": 30,
+    "price": 125,
+    "description": "OEM bearings spare part (NBC-6301-2RS) compatible with TVS Jupiter, Suzuki Access 125."
+  },
+  {
+    "id": "BULK-096",
+    "name": "Crankshaft Main Bearing 6304 C3",
+    "partNumber": "SKF-6304-C3",
+    "category": "Bearings",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero Passion Pro"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-D02",
+    "quantity": 18,
+    "price": 240,
+    "description": "OEM bearings spare part (SKF-6304-C3) compatible with Hero Splendor Plus, Hero Passion Pro."
+  },
+  {
+    "id": "BULK-097",
+    "name": "Crankshaft Bearing 63/28",
+    "partNumber": "KOY-63-28",
+    "category": "Bearings",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "Honda Unicorn 160"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-D02",
+    "quantity": 14,
+    "price": 380,
+    "description": "OEM bearings spare part (KOY-63-28) compatible with Bajaj Pulsar 150, Honda Unicorn 160."
+  },
+  {
+    "id": "BULK-098",
+    "name": "Gearbox Countershaft Bearing 6202",
+    "partNumber": "SKF-6202-Z",
+    "category": "Bearings",
+    "compatibleVehicles": [
+      "Honda Shine",
+      "Bajaj Discover 125"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-D02",
+    "quantity": 24,
+    "price": 130,
+    "description": "OEM bearings spare part (SKF-6202-Z) compatible with Honda Shine, Bajaj Discover 125."
+  },
+  {
+    "id": "BULK-099",
+    "name": "Connecting Rod Needle Bearing",
+    "partNumber": "INA-CRN-150",
+    "category": "Bearings",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "TVS Apache RTR 160"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-D02",
+    "quantity": 16,
+    "price": 195,
+    "description": "OEM bearings spare part (INA-CRN-150) compatible with Bajaj Pulsar 150, TVS Apache RTR 160."
+  },
+  {
+    "id": "BULK-100",
+    "name": "Swingarm Pivot Bush & Bearing",
+    "partNumber": "OEM-SWB-P150",
+    "category": "Bearings",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "Yamaha FZ-S V3"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 1,
+    "boxNumber": "BOX-D02",
+    "quantity": 20,
+    "price": 175,
+    "description": "OEM bearings spare part (OEM-SWB-P150) compatible with Bajaj Pulsar 150, Yamaha FZ-S V3."
+  },
+  {
+    "id": "BULK-101",
+    "name": "Front Fork Oil Seal Pair 30x40.5",
+    "partNumber": "NOK-FOS-SPL",
+    "category": "Suspension",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Shine"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-D03",
+    "quantity": 36,
+    "price": 130,
+    "description": "OEM suspension spare part (NOK-FOS-SPL) compatible with Hero Splendor Plus, Honda Shine."
+  },
+  {
+    "id": "BULK-102",
+    "name": "Front Fork Oil Seal Pair 31x43",
+    "partNumber": "NOK-FOS-P150",
+    "category": "Suspension",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "TVS Apache RTR 160"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-D03",
+    "quantity": 28,
+    "price": 155,
+    "description": "OEM suspension spare part (NOK-FOS-P150) compatible with Bajaj Pulsar 150, TVS Apache RTR 160."
+  },
+  {
+    "id": "BULK-103",
+    "name": "Front Fork Dust Wiper Seal Pair",
+    "partNumber": "GAB-FDS-31",
+    "category": "Suspension",
+    "compatibleVehicles": [
+      "Bajaj Pulsar NS200",
+      "Yamaha R15 V3"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-D03",
+    "quantity": 22,
+    "price": 120,
+    "description": "OEM suspension spare part (GAB-FDS-31) compatible with Bajaj Pulsar NS200, Yamaha R15 V3."
+  },
+  {
+    "id": "BULK-104",
+    "name": "Front Fork Oil 175ml Bottle",
+    "partNumber": "MOT-FO-10W",
+    "category": "Suspension",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Activa 6G",
+      "Bajaj Pulsar 150"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-D03",
+    "quantity": 30,
+    "price": 140,
+    "description": "OEM suspension spare part (MOT-FO-10W) compatible with Hero Splendor Plus, Honda Activa 6G."
+  },
+  {
+    "id": "BULK-105",
+    "name": "Rear Monoshock Bush Kit",
+    "partNumber": "GAB-MSB-FZ",
+    "category": "Suspension",
+    "compatibleVehicles": [
+      "Yamaha FZ-S V3",
+      "Honda Unicorn 160"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-D03",
+    "quantity": 18,
+    "price": 110,
+    "description": "OEM suspension spare part (GAB-MSB-FZ) compatible with Yamaha FZ-S V3, Honda Unicorn 160."
+  },
+  {
+    "id": "BULK-106",
+    "name": "Kick Shaft Oil Seal 16x28x7",
+    "partNumber": "NOK-KOS-1628",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Shine"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-D04",
+    "quantity": 42,
+    "price": 45,
+    "description": "OEM engine spare part (NOK-KOS-1628) compatible with Hero Splendor Plus, Honda Shine."
+  },
+  {
+    "id": "BULK-107",
+    "name": "Gear Shifter Oil Seal 12x22x7",
+    "partNumber": "NOK-GOS-1222",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Bajaj Pulsar 150"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-D04",
+    "quantity": 45,
+    "price": 40,
+    "description": "OEM engine spare part (NOK-GOS-1222) compatible with Hero Splendor Plus, Bajaj Pulsar 150."
+  },
+  {
+    "id": "BULK-108",
+    "name": "Countershaft Sprocket Oil Seal",
+    "partNumber": "NOK-SOS-2034",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "TVS Apache RTR 160"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-D04",
+    "quantity": 35,
+    "price": 55,
+    "description": "OEM engine spare part (NOK-SOS-2034) compatible with Bajaj Pulsar 150, TVS Apache RTR 160."
+  },
+  {
+    "id": "BULK-109",
+    "name": "Magneto Crankcase Oil Seal",
+    "partNumber": "NOK-MOS-1830",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Honda Activa 6G",
+      "TVS Jupiter"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-D04",
+    "quantity": 30,
+    "price": 60,
+    "description": "OEM engine spare part (NOK-MOS-1830) compatible with Honda Activa 6G, TVS Jupiter."
+  },
+  {
+    "id": "BULK-110",
+    "name": "Carburetor Bowl O-Ring Seal",
+    "partNumber": "OEM-CBR-OR",
+    "category": "Engine",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Bajaj Platina 100"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 2,
+    "boxNumber": "BOX-D04",
+    "quantity": 50,
+    "price": 30,
+    "description": "OEM engine spare part (OEM-CBR-OR) compatible with Hero Splendor Plus, Bajaj Platina 100."
+  },
+  {
+    "id": "BULK-111",
+    "name": "M8x45 High Tensile Flange Bolt (10x)",
+    "partNumber": "TVS-BLT-M845",
+    "category": "Fasteners",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Bajaj Pulsar 150"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-D05",
+    "quantity": 60,
+    "price": 75,
+    "description": "OEM fasteners spare part (TVS-BLT-M845) compatible with Hero Splendor Plus, Bajaj Pulsar 150."
+  },
+  {
+    "id": "BULK-112",
+    "name": "M10x65 Engine Mount Bolt & Nut",
+    "partNumber": "TVS-BLT-M1065",
+    "category": "Fasteners",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "Royal Enfield Classic 350"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-D05",
+    "quantity": 40,
+    "price": 95,
+    "description": "OEM fasteners spare part (TVS-BLT-M1065) compatible with Bajaj Pulsar 150, Royal Enfield Classic 350."
+  },
+  {
+    "id": "BULK-113",
+    "name": "Front Wheel Axle Rod + Lock Nut",
+    "partNumber": "OEM-AXL-SPL",
+    "category": "Fasteners",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Hero HF Deluxe"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-D05",
+    "quantity": 20,
+    "price": 145,
+    "description": "OEM fasteners spare part (OEM-AXL-SPL) compatible with Hero Splendor Plus, Hero HF Deluxe."
+  },
+  {
+    "id": "BULK-114",
+    "name": "Exhaust Silencer Stud & Brass Nut",
+    "partNumber": "OEM-EXS-M6",
+    "category": "Fasteners",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Activa 6G"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-D05",
+    "quantity": 45,
+    "price": 65,
+    "description": "OEM fasteners spare part (OEM-EXS-M6) compatible with Hero Splendor Plus, Honda Activa 6G."
+  },
+  {
+    "id": "BULK-115",
+    "name": "Disc Rotor Allen Bolt Set (6 Pc)",
+    "partNumber": "OEM-DRB-M8",
+    "category": "Fasteners",
+    "compatibleVehicles": [
+      "Bajaj Pulsar 150",
+      "TVS Apache RTR 160"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-D05",
+    "quantity": 32,
+    "price": 110,
+    "description": "OEM fasteners spare part (OEM-DRB-M8) compatible with Bajaj Pulsar 150, TVS Apache RTR 160."
+  },
+  {
+    "id": "BULK-116",
+    "name": "Fairing Body Screw & Clip Kit (20x)",
+    "partNumber": "OEM-FSC-ACT",
+    "category": "Fasteners",
+    "compatibleVehicles": [
+      "Honda Activa 6G",
+      "TVS Jupiter",
+      "Suzuki Access 125"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-D06",
+    "quantity": 55,
+    "price": 85,
+    "description": "OEM fasteners spare part (OEM-FSC-ACT) compatible with Honda Activa 6G, TVS Jupiter."
+  },
+  {
+    "id": "BULK-117",
+    "name": "Mudguard Fender Rubber Grommet Set",
+    "partNumber": "OEM-GRM-10",
+    "category": "Fasteners",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Bajaj Pulsar 150"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-D06",
+    "quantity": 50,
+    "price": 50,
+    "description": "OEM fasteners spare part (OEM-GRM-10) compatible with Hero Splendor Plus, Bajaj Pulsar 150."
+  },
+  {
+    "id": "BULK-118",
+    "name": "Battery Terminal Bolt & Nut Pair",
+    "partNumber": "OEM-BTB-M6",
+    "category": "Fasteners",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Activa 6G"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-D06",
+    "quantity": 70,
+    "price": 30,
+    "description": "OEM fasteners spare part (OEM-BTB-M6) compatible with Hero Splendor Plus, Honda Activa 6G."
+  },
+  {
+    "id": "BULK-119",
+    "name": "Handlebar Mirror Clamp Bolt M10",
+    "partNumber": "OEM-MRB-M10",
+    "category": "Fasteners",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Bajaj Pulsar 150"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-D06",
+    "quantity": 40,
+    "price": 45,
+    "description": "OEM fasteners spare part (OEM-MRB-M10) compatible with Hero Splendor Plus, Bajaj Pulsar 150."
+  },
+  {
+    "id": "BULK-120",
+    "name": "Number Plate Rivet & Washer Pack",
+    "partNumber": "OEM-NPR-25",
+    "category": "Fasteners",
+    "compatibleVehicles": [
+      "Hero Splendor Plus",
+      "Honda Activa 6G",
+      "Royal Enfield Classic 350"
+    ],
+    "rackId": "RACK-D",
+    "shelfNumber": 3,
+    "boxNumber": "BOX-D06",
+    "quantity": 65,
+    "price": 55,
+    "description": "OEM fasteners spare part (OEM-NPR-25) compatible with Hero Splendor Plus, Honda Activa 6G."
+  }
+]
