@@ -59,6 +59,9 @@ Query ──► DeepTai On-Device ──► confidence ≥ 0.60? ──► Retur
 | **Internet** | Not required | Required |
 | **Cost** | Zero tokens | Firebase free tier |
 
+## System Architecture
+![alt text](image.png)
+
 ---
 
 ## 🗂️ Repository Structure

@@ -24,7 +24,7 @@ flutter run
 |---|---|
 | `lib/main.dart` | Firebase.initializeApp + App Check activation |
 | `lib/firebase_options.dart` | Firebase project credentials (sparespot-ai) |
-| `lib/services/hybrid_ai_service.dart` | **All AI calls** — `FirebaseAI.googleAI().generativeModel('gemini-2.0-flash')` |
+| `lib/services/hybrid_ai_service.dart` | **All AI calls** — `FirebaseAI.googleAI().generativeModel('gemini-3.8-flash')` |
 | `lib/services/firestore_sync_service.dart` | Real-time Firestore inventory sync |
 | `android/app/google-services.json` | Firebase Android config |
 
